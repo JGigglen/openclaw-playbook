@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The OpenClaw Money Playbook — 5 Ways to Make $10K/Month with AI Agents</title>
+    <meta name="description" content="A step-by-step playbook for non-technical entrepreneurs who want to turn OpenClaw and MaxClaw into real monthly revenue. Five proven models, real numbers, and a 30-day action plan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #0a0a0a;
+            --text: #ffffff;
+            --text-muted: #a0a0a0;
+            --accent: #00ff88;
+            --card-bg: #111111;
+            --card-border: #222222;
+            --section-gap: 5rem;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 17px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* ---- HERO ---- */
+        .hero {
+            padding: 6rem 0 4rem;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent);
+            border: 1px solid var(--accent);
+            border-radius: 100px;
+            padding: 0.35rem 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 6vw, 3.4rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            line-height: 1.4;
+        }
+
+        .subheadline {
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.65;
+        }
+
+        /* ---- CTA BUTTON ---- */
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #0a0a0a;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+        }
+
+        .cta-sub {
+            display: block;
+            margin-top: 0.75rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* ---- SECTIONS ---- */
+        section {
+            padding: var(--section-gap) 0;
+            border-top: 1px solid var(--card-border);
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.25;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            color: var(--text-muted);
+        }
+
+        strong, b {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        /* ---- PROBLEM ---- */
+        .problem p:first-of-type {
+            font-size: 1.25rem;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        /* ---- WHAT'S INSIDE ---- */
+        .inside-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .inside-list li {
+            padding: 1.25rem 1.5rem;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 10px;
+            color: var(--text-muted);
+            line-height: 1.65;
+        }
+
+        .inside-list li strong {
+            color: var(--accent);
+        }
+
+        /* ---- PROOF CARDS ---- */
+        .proof-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .proof-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        .proof-card .proof-number {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 0.25rem;
+        }
+
+        .proof-card .proof-subtitle {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 0.75rem;
+        }
+
+        .proof-card p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        /* ---- WHO FOR / NOT FOR ---- */
+        .audience-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .audience-list li {
+            padding-left: 1.75rem;
+            position: relative;
+            color: var(--text-muted);
+        }
+
+        .audience-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.55rem;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+
+        .for-list li::before {
+            background-color: var(--accent);
+        }
+
+        .not-list li::before {
+            background-color: #ff4444;
+        }
+
+        /* ---- PRICING ---- */
+        .pricing-section {
+            text-align: center;
+        }
+
+        .pricing-comparisons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .pricing-compare-item {
+            text-align: center;
+        }
+
+        .pricing-compare-item .compare-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-decoration: line-through;
+        }
+
+        .pricing-compare-item .compare-label {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 0.25rem;
+        }
+
+        .pricing-actual {
+            margin-bottom: 1rem;
+        }
+
+        .pricing-actual .price-big {
+            font-size: 4rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .pricing-actual .price-label {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-top: 0.5rem;
+        }
+
+        .pricing-body {
+            max-width: 560px;
+            margin: 0 auto;
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .pricing-bottom-line {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 2rem;
+        }
+
+        /* ---- FAQ ---- */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 0;
+            cursor: pointer;
+            user-select: none;
+            background: none;
+            border: none;
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-align: left;
+            width: 100%;
+            line-height: 1.4;
+        }
+
+        .faq-question:hover {
+            color: var(--accent);
+        }
+
+        .faq-icon {
+            flex-shrink: 0;
+            margin-left: 1rem;
+            font-size: 1.4rem;
+            font-weight: 300;
+            transition: transform 0.2s ease;
+            color: var(--text-muted);
+        }
+
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer-inner {
+            padding: 0 0 1.25rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        /* ---- FINAL CTA ---- */
+        .final-cta {
+            text-align: center;
+            padding: 5rem 0 6rem;
+        }
+
+        .final-cta h2 {
+            margin-bottom: 1rem;
+        }
+
+        .final-cta p {
+            max-width: 500px;
+            margin: 0 auto 2rem;
+        }
+
+        /* ---- FOOTER ---- */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            border-top: 1px solid var(--card-border);
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        /* ---- RESPONSIVE ---- */
+        @media (max-width: 600px) {
+            body {
+                font-size: 16px;
+            }
+
+            .hero {
+                padding: 4rem 0 3rem;
+            }
+
+            section {
+                padding: 3.5rem 0;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .cta-btn {
+                display: block;
+                text-align: center;
+                padding: 1rem 1.5rem;
+                font-size: 1rem;
+            }
+
+            .pricing-comparisons {
+                gap: 1.25rem;
+            }
+
+            .pricing-actual .price-big {
+                font-size: 3rem;
+            }
+
+            .inside-list li {
+                padding: 1rem 1.15rem;
+            }
+
+            .proof-card {
+                padding: 1.5rem;
+            }
+
+            .final-cta {
+                padding: 4rem 0 5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-badge">70-Page PDF Playbook</div>
+            <h1>The OpenClaw Money Playbook</h1>
+            <p class="hero-subtitle">How Non-Technical Entrepreneurs Are Making $10K-$50K/Month with AI Agents</p>
+            <p class="subheadline">A step-by-step playbook for non-technical entrepreneurs who want to turn OpenClaw and MaxClaw into real monthly revenue. Five proven models, real numbers, and a 30-day action plan to go from zero to your first $2K-$5K month.</p>
+            <a href="https://buy.stripe.com/7sY5kD4p69t56qQ6Lkebu00" class="cta-btn">Get Instant Access &mdash; $27</a>
+            <span class="cta-sub">Instant PDF download. No subscription. No upsells.</span>
+        </div>
+    </header>
+
+    <!-- DIVIDER -->
+    <div style="max-width:120px;height:2px;background:var(--accent);margin:0 auto;"></div>
+
+    <!-- PROBLEM -->
+    <section class="problem">
+        <div class="container">
+            <div class="section-label">The Problem</div>
+            <p>Everybody's talking about AI agents. Nobody's showing you how to actually make money with them.</p>
+            <p>You've seen the hype. You've watched the demos. Maybe you've even installed OpenClaw or MaxClaw. But then what? You stare at the screen, tinker with some settings, and end up right where you started &mdash; with a cool tool and zero revenue.</p>
+            <p>The gap isn't the technology. The technology works. The gap is that nobody has laid out a clear, repeatable path from "I have OpenClaw running" to "I have clients paying me every month." Most guides tell you what AI agents <em>can</em> do. This playbook tells you exactly how to get paid.</p>
+        </div>
+    </section>
+
+    <!-- WHAT'S INSIDE -->
+    <section>
+        <div class="container">
+            <div class="section-label">What's Inside</div>
+            <h2>70 pages. Five revenue models. Everything you need to start.</h2>
+            <ul class="inside-list">
+                <li><strong>The Felix Model</strong> &mdash; How to deploy autonomous agents that monitor communities, qualify leads, and generate affiliate commissions 24/7. Includes three sample agent prompts you can copy and a 14-day deployment plan.</li>
+                <li><strong>The Content Machine</strong> &mdash; Use Genviral + ClawVid to produce 10-30 videos per day and collect Creator Rewards from TikTok, YouTube Shorts, and Instagram Reels. Full tech stack and 3-day setup guide included.</li>
+                <li><strong>Done-For-You Agency</strong> &mdash; Sell AI receptionists ($500 setup + $300/month), Google review response agents ($150/month), and content repurposing ($600-$1,200/month) to local businesses. Includes sales scripts, live demo playbook, and a 30-day plan to land your first 10 clients.</li>
+                <li><strong>Setup-As-A-Service</strong> &mdash; Three packages ($500 / $1,200 / $2,000) for installing and configuring OpenClaw for other entrepreneurs. Pre-setup checklists, Loom walkthrough templates, and managed hosting upsell included.</li>
+                <li><strong>ClawHub Skills</strong> &mdash; Build an OpenClaw skill in a weekend, upload it to the marketplace, and earn $300-$1,000/month in passive downloads. Covers what categories sell best and how to market them.</li>
+                <li><strong>10 Mistakes That Kill Agent Businesses</strong> &mdash; Pricing too low, building without validating demand, ignoring churn, and 7 other pitfalls that stop people before they start. Each one comes with a specific fix.</li>
+                <li><strong>Complete tech stacks for every model</strong> &mdash; Twilio, ElevenLabs, Calendly, Airtable, fal.ai, Postiz, and more. No guessing which tools to use or how they connect.</li>
+                <li><strong>A 30-day action plan</strong> &mdash; Week 1: pick a model and build the MVP. Week 2: launch with pilot pricing and close your first 1-3 customers. Week 3: fix what broke and double down. Week 4: add revenue stream number two.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROOF -->
+    <section>
+        <div class="container">
+            <div class="section-label">Real Numbers</div>
+            <h2>These models are already working.</h2>
+            <div class="proof-grid">
+                <div class="proof-card">
+                    <div class="proof-number">$14,718 in 3 weeks</div>
+                    <div class="proof-subtitle">The Felix Model in action</div>
+                    <p>An entrepreneur gave an AI agent named Felix full autonomy &mdash; its own X account, Stripe account, GitHub, and email. Felix ran on a Mac Mini 24/7 with no human intervention. It built a product, created a landing page, and generated $14,718 in revenue in 21 days. Chapter 1 breaks down the exact 3-layer memory system and three revenue streams you can replicate.</p>
+                </div>
+                <div class="proof-card">
+                    <div class="proof-number">$36,791 in one month</div>
+                    <div class="proof-subtitle">The Content Machine at scale</div>
+                    <p>A creator started posting OpenClaw-generated content on TikTok with 200 followers. Within two weeks: 500,000+ views. By the end of month one: $36,791 from Creator Rewards alone. Chapter 2 walks through the Genviral + ClawVid stack that makes this possible and shows you how to set it up in 3 days.</p>
+                </div>
+                <div class="proof-card">
+                    <div class="proof-number">$3,600 in month one</div>
+                    <div class="proof-subtitle">Setup-As-A-Service from scratch</div>
+                    <p>An entrepreneur launched a Setup-As-A-Service offer and completed 6 installations in the first month &mdash; 4 at $500 and 2 at $1,200. Total time invested: 18 hours. Effective hourly rate: $200. Another closed a $5,000 enterprise deal on Day 5. Chapter 4 gives you the three pricing packages and the exact delivery process.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO THIS IS FOR -->
+    <section>
+        <div class="container">
+            <div class="section-label">Who This Is For</div>
+            <ul class="audience-list for-list">
+                <li><strong>Non-technical entrepreneurs</strong> who can follow instructions but don't write code. Every model in the playbook uses no-code tools and copy-paste agent prompts.</li>
+                <li><strong>Freelancers, consultants, and agency owners</strong> who want to add AI services to their existing business. The DFY Agency chapter is built around selling to the clients you already know.</li>
+                <li><strong>Anyone who has OpenClaw or MaxClaw installed</strong> and wants to stop experimenting and start earning. If you've been tinkering for weeks without revenue, this is the bridge.</li>
+            </ul>
+
+            <div style="margin-top: 2.5rem;">
+                <div class="section-label" style="color: #ff4444;">Who This Is Not For</div>
+                <ul class="audience-list not-list">
+                    <li><strong>People looking for get-rich-quick schemes.</strong> Every model in this playbook requires real work &mdash; building agents, doing outreach, closing clients. The 30-day plan assumes you're putting in 2-4 hours per day.</li>
+                    <li><strong>Developers who want deep technical documentation.</strong> This is a business playbook, not an API reference. If you want code tutorials, the OpenClaw docs are free. This is about turning the tech into cash.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-label">Pricing</div>
+            <h2>Get the complete playbook.</h2>
+
+            <div class="pricing-comparisons">
+                <div class="pricing-compare-item">
+                    <div class="compare-price">$500/hr</div>
+                    <div class="compare-label">AI consultant</div>
+                </div>
+                <div class="pricing-compare-item">
+                    <div class="compare-price">$997</div>
+                    <div class="compare-label">Typical AI course</div>
+                </div>
+                <div class="pricing-compare-item">
+                    <div class="compare-price">$199/mo</div>
+                    <div class="compare-label">Mastermind group</div>
+                </div>
+            </div>
+
+            <div class="pricing-actual">
+                <div class="price-big">$27</div>
+                <div class="price-label">One-time payment</div>
+            </div>
+
+            <div class="pricing-body">
+                <p>That's less than a single hour of consulting. Less than one month of most AI courses. Less than the Twilio phone number you'll set up for your first client.</p>
+                <p>For context: the DFY Agency chapter alone shows you how to build a $20K/month business working 16 hours a week. The Felix chapter includes three copy-paste agent prompts that took weeks to develop. The 30-day action plan tells you exactly what to do on Day 1, Day 7, Day 14, and Day 30.</p>
+                <p>You could figure this out yourself in 3-6 months of trial and error. Or you could read the playbook this weekend and start building Monday.</p>
+            </div>
+
+            <p class="pricing-bottom-line">$27 one-time. Instant PDF download. No subscription. No upsells.</p>
+
+            <a href="https://buy.stripe.com/7sY5kD4p69t56qQ6Lkebu00" class="cta-btn">Get Instant Access &mdash; $27</a>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+        <div class="container">
+            <div class="section-label">FAQ</div>
+            <h2>Common questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">Do I need to know how to code? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">No. The playbook is written for non-technical entrepreneurs. Every model uses no-code tools (OpenClaw, MaxClaw, Calendly, Airtable, Google Sheets) and includes copy-paste agent prompts. If you can follow step-by-step instructions and click buttons, you have the skills you need.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How long before I see results? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">The 30-day action plan is designed to get your first paying customer or first revenue within 14 days. Week 1 is building your MVP. Week 2 is launching with pilot pricing and doing outreach. Most people who execute the plan consistently see $500-$1,000 in revenue by Day 21.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What tools do I need to get started? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">OpenClaw (free, open-source) or MaxClaw ($19/month, no-code alternative). Beyond that, the specific tools depend on which model you pick &mdash; Twilio for AI receptionists, fal.ai for video generation, Calendly for booking. Each chapter lists the exact tech stack. Most tools have free tiers or cost under $20/month.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is it still a good time to start? Isn't the market saturated? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">The opposite. OpenClaw and MaxClaw are still early. Most entrepreneurs know AI is powerful but haven't figured out how to monetize it yet. That's the window this playbook is built for. Local businesses still don't have AI receptionists. Most communities still have unanswered recommendation threads. The people who move now capture the market before it gets crowded.</div></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What if it doesn't work for me? <span class="faq-icon">+</span></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">The playbook gives you five different revenue models. If one doesn't fit your situation, another will. The DFY Agency model works for anyone who can talk to local business owners. Setup-As-A-Service works for anyone who can do a Zoom call. The Content Machine works for anyone willing to post consistently. Pick the model that matches your strengths and network.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Stop tinkering. Start earning.</h2>
+            <p>Five revenue models. Real numbers. A 30-day action plan. Everything you need to go from "OpenClaw installed" to "clients paying me monthly."</p>
+            <a href="https://buy.stripe.com/7sY5kD4p69t56qQ6Lkebu00" class="cta-btn">Get Instant Access &mdash; $27</a>
+            <span class="cta-sub">Instant PDF download. No subscription. No upsells.</span>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            &copy; 2026 The OpenClaw Money Playbook. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- FAQ ACCORDION JS -->
+    <script>
+        document.querySelectorAll('.faq-question').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var item = this.parentElement;
+                var answer = item.querySelector('.faq-answer');
+                var isOpen = item.classList.contains('open');
+
+                document.querySelectorAll('.faq-item.open').forEach(function(openItem) {
+                    openItem.classList.remove('open');
+                    openItem.querySelector('.faq-answer').style.maxHeight = null;
+                });
+
+                if (!isOpen) {
+                    item.classList.add('open');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
